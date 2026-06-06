@@ -1,5 +1,11 @@
 # Mini RAG (FastAPI + Chroma + Claude)
 
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/Vector%20DB-Chroma-FF6B6B)
+![Claude](https://img.shields.io/badge/LLM-Claude-D97757)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 A small, working Retrieval-Augmented Generation API. You give it documents,
 then ask questions, and it answers using only what is in those documents, with
 sources. Built to learn the moving parts of a real RAG system.
