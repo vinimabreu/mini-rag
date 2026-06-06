@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and local config
+.env
+
+# Vector store data (generated at runtime)
+chroma_data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

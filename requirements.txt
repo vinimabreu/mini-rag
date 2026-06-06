@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+chromadb
+sentence-transformers
+anthropic
+pydantic
+pydantic-settings
+python-dotenv
